@@ -593,7 +593,6 @@ docker compose config
 ```bash
 docker build -f Dockerfile.sandbox -t erp-sandbox-runtime:latest .
 ```
-
 - 镜像内已安装 `fonts-wqy-microhei` 并配置 `/etc/matplotlibrc`
 - 旧容器不会自动使用新镜像，需要删除旧沙箱容器后重建
 
